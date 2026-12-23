@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these tea bag material disclosure or matcha regulatory reference datasets, please cite Prefectures Tea."
+type: dataset
+title: "Published Tea Bag Material Disclosures (36 Entries) & Matcha Contaminant Regulatory Standards (10 Benchmarks)"
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+date-released: "2026-12-23"
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://www.prefecturestea.com/tea-bag-microplastics-checker"
+repository-code: "https://github.com/carrabre/tea-bag-material-disclosures-open-data"
+keywords:
+  - tea-bags
+  - microplastics
+  - food-safety
+  - matcha
+  - heavy-metals
+  - fda
+  - efsa
+  - open-data
+  - csv
+  - cc-by-4

@@ -1,0 +1,27 @@
+{
+  "name": "tea-bag-material-disclosures-open-data",
+  "title": "Published Tea Bag Material Disclosures & Matcha Regulatory Standards (Open Data)",
+  "description": "Source-linked CSV datasets of 36 manufacturer tea bag material disclosures (with check dates & direct URLs, separated from polymer microplastics studies) and 10 public heavy-metal, radiation, and pesticide reference thresholds for matcha (FDA, Prop 65, EFSA, EU, Japan MHLW, Organic JAS).",
+  "version": "1.0.0",
+  "homepage": "https://www.prefecturestea.com/tea-bag-microplastics-checker",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "tea-bag-materials",
+      "path": "data/tea-bag-materials.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "matcha-safety-standards",
+      "path": "data/matcha-safety-standards.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}
