@@ -8,6 +8,9 @@ Source-linked, fact-checked open datasets compiling:
 - **Interactive Matcha COA Heavy Metals & Standards Checker:** https://www.prefecturestea.com/matcha-safety-checker
 - **Full Prefectures Open Data Hub:** https://www.prefecturestea.com/data
 - **How We Check Facts:** https://www.prefecturestea.com/how-we-check-facts
+- **Matcha Price per Gram Checker:** https://www.prefecturestea.com/matcha-price-checker
+- **Japanese Matcha Price per kg (Japan Customs):** https://www.prefecturestea.com/matcha-price-per-kg
+- **Agents & Hosted MCP Directory:** https://www.prefecturestea.com/agents
 
 ## Scope & Disclaimer
 - These CSVs summarize published manufacturer statements and public regulatory documents for informational research only (not independent lab testing of retail SKUs and not medical advice).
