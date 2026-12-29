@@ -11,6 +11,9 @@ Source-linked, fact-checked open datasets compiling:
 - **Matcha Price per Gram Checker:** https://www.prefecturestea.com/matcha-price-checker
 - **Japanese Matcha Price per kg (Japan Customs):** https://www.prefecturestea.com/matcha-price-per-kg
 - **Agents & Hosted MCP Directory:** https://www.prefecturestea.com/agents
+- **Loose Leaf vs. Tea Bags for Cafés & Restaurants:** https://www.prefecturestea.com/learn/bulk-loose-leaf-vs-tea-bags-cafes
+- **US Wholesale Loose-Leaf Japanese Green Tea (1 kg MOQ split 500 g each, tasting credit, ships from California in 2 business days):** https://www.prefecturestea.com/wholesale
+- **Café & Restaurant Sencha Operations Open Kit (CSV/JSON & Spec Card, CC BY 4.0):** https://github.com/carrabre/japanese-green-tea-cafe-operations-kit
 
 ## Scope & Disclaimer
 - These CSVs summarize published manufacturer statements and public regulatory documents for informational research only (not independent lab testing of retail SKUs and not medical advice).
